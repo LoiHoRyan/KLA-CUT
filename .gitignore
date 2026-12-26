@@ -1,0 +1,45 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+_internal/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Binaries, installers & heavy ML/media assets
+*.exe
+*.dll
+*.pyd
+*.so
+*.dylib
+*.onnx
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.ckpt
+
+# Local runtime state & logs
+.klacut/
+logs/
+*.log
+
+# Node runtime deps (if installed locally for remotion_runtime)
+node_modules/
+
+# Secrets & environment
+.env
+.env.*
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

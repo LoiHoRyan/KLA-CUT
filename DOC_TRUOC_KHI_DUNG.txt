@@ -1,0 +1,31 @@
+KLACUT 1.0.0 - Bản Windows x64 KHÔNG kèm model/dữ liệu cá nhân
+
+CÀI ĐẶT
+1. Chạy KLACUT_PRO_Setup_1.0.0_KhongModel.exe (cài cho người dùng hiện tại,
+   không cần quyền Admin). Không cần cài Python hoặc FFmpeg riêng.
+2. Cài xong, KLACUT mở kèm "Thiết lập thành phần". Trình này dò máy
+   (GPU, dung lượng trống) và hỏi từng phần nặng cần tải thêm:
+   - Thư viện CUDA 12 + cuDNN 9 (chỉ máy có card NVIDIA) cho Whisper GPU
+   - Model Whisper (chọn cỡ), model tách nền, nhận cảnh, CLIP
+   - Python 3.10 (cần cho giọng VieNeu offline và AI MC)
+   - Ollama + model xem hình Qwen3-VL (khoảng 4-8 GB)
+   - Giọng VieNeu offline
+   - AI MC Ditto
+   Phần nào không cần thì bỏ chọn. Có thể mở lại bất cứ lúc nào từ menu
+   "Thiết lập thành phần (model, GPU, giọng offline...)..." hoặc chạy
+   KLACUT.exe --thiet-lap. Nhật ký tải ở %USERPROFILE%\.klacut\logs.
+
+KHÔNG KÈM
+Model/checkpoint, LoRA đã train, giọng cá nhân (Voice V2/V3/V4), API key,
+token máy render, dự án hoặc video của máy phát triển. Không tự chuyển
+dữ liệu cá nhân từ máy cũ. Chức năng dùng dịch vụ Cloud cần tự nhập key.
+
+LƯU Ý
+Mở EXE thành công chưa có nghĩa AI đã sẵn sàng: cần tải thành phần ở trên.
+Bản build từ mã đã commit (xem SOURCE.json trong thư mục build).
+Bộ cài chưa ký số; Windows SmartScreen có thể cảnh báo.
+Gỡ cài đặt trong Settings > Apps. Gỡ cài KHÔNG xóa %USERPROFILE%\.klacut
+(model đã tải, cấu hình) và không xóa dự án.
+Giấy phép thư viện đi kèm trong THIRD_PARTY_NOTICES. FFmpeg là chương trình
+riêng, bản GPLv3 của Gyan; nguồn/revision ghi trong FFmpeg-README.txt.
+Không coi gói này là thẩm định pháp lý phân phối thương mại.
